@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [vishalmishra/InterviewQuestions](https://github.com/vishalmishra/InterviewQuestions). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-49-orange.svg?style=flat-square)](#contributors)
 ![](https://github.com/rishabh115/Interview-Questions/blob/master/thumbnail.png)
